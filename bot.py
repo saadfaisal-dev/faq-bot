@@ -20,7 +20,8 @@ class FAQBot(Bot):
         self.__faq = {
           "services": "(Estimating, Take-off, Architecture)",
           "time": "(Average time will be 2 to 3 working days)",
-          "rate": "(First you have to share the Plans of your work after reviewing them we will let you know the exact quote for your work)"
+          "rate": "(First you have to share the Plans of your work after reviewing them we will let you know the exact quote for your work)",
+          "location": "(We are located in Chicago, IL)"
       }        
 
     def reply(self, message):
